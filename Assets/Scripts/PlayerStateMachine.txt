@@ -1,0 +1,18 @@
+using UnityEngine;
+
+public class PlayerStateMachine
+{
+
+    public PlayerState currentstate{ get; private set;}
+
+    public void Initialize(PlayerState statingstate){
+        currentstate = startingstate;
+        currentstate.Enter();
+    }
+
+    public void ChangeState(Playerstate newstate){
+        currentstate.Exit();
+        currentstate = newstate;
+        currentstate.Enter();
+    }
+}

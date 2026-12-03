@@ -1,0 +1,41 @@
+using UnityEngine;
+
+public class PlayerState
+{
+    protected Player Player;
+    protected PlayerStateMachine statemachine;
+    protected PlayerData playerdata;
+
+    protected float starttime;
+    protected string Animbool;
+
+    public PlayerState(Player player, PlayerStateMachine statemachine, PlayerData playerdata, string animBool ){
+
+    this.player = player;
+    this.statemachine = statemachine;
+    this.playerdata = playerdata;
+    this.Animbool = Animbool;
+    }
+    
+
+    public virtual void Enter(){
+        DoCheck();
+        starttime = Time.time;
+        player.Anim.SetBool("Animbool", true);
+    }
+
+    public virtual void Exit(){
+        player.Anim.SetBool("Animbool);
+    }
+
+    public virtual void LogicUpdate(){
+
+    }
+    public virtual void PhysicsUpdate(){
+        DoCheck()
+
+    }
+    public virutal void DoCheck(){
+
+    }
+}
