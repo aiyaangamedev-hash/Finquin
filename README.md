@@ -1,4 +1,4 @@
-<img width="1723" height="895" alt="image" src="https://github.com/user-attachments/assets/a8ac8eda-4b91-41df-b80e-d6c73ad07f36" /># Finquin
+## Introduction
 
 Finquin is a 2D top-down action game developed in Unity as part of my game development portfolio. The project focuses on responsive combat, enemy AI, animation systems, and gameplay programming.
 
@@ -31,9 +31,10 @@ Finquin is a 2D top-down action game developed in Unity as part of my game devel
 | Dash        | Shift |
 |Jump         | Space|
 ## Screenshots
-<img width="1331" height="831" alt="image" src="https://github.com/user-attachments/assets/032f6ddd-6d5e-4e45-abf0-e6189713aa83" />
-<img width="1562" height="871" alt="image" src="https://github.com/user-attachments/assets/7e8b7eb5-f4db-4eee-823c-ade9f973f25e" />
-<img width="1452" height="938" alt="image" src="https://github.com/user-attachments/assets/c74f610c-49f7-495b-895b-2887ccd67f82" />
+<img width="1721" height="916" alt="image" src="https://github.com/user-attachments/assets/ce27246a-094a-49e8-8c75-5f4db5087c2e" />
+<img width="1490" height="721" alt="image" src="https://github.com/user-attachments/assets/68599ed9-d9a0-4e75-9040-e9038f37bc0d" />
+<img width="1917" height="951" alt="image" src="https://github.com/user-attachments/assets/7d0d6d0e-ffe5-4ecd-957d-c26c09475644" />
+
 
 
 
